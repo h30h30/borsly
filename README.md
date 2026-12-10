@@ -2,7 +2,7 @@
 
 # Borsly — 24/7 Solana Stocks, Dollar Savings & Real Stock Guard
 
-**Live App:** `[Paste your Vercel URL here after deploy]`  
+**Live App:** `[https://borsly.vercel.app/](https://borsly.vercel.app/)`  
 **3-Minute Demo Video:** `[Paste your YouTube / Loom / X video link here]`  
 **Hackathon Track:** CoinGecko × Superteam Long Tail Hackathon — **Consumer Track**  
 **Build Timeline:** Built from scratch starting **December 1, 2026** specifically for this hackathon.
