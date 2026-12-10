@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #090D16;
+  background-image: radial-gradient(rgba(31, 42, 62, 0.45) 1px, transparent 1px);
+  background-size: 24px 24px;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: #090D16; }
+::-webkit-scrollbar-thumb { background: #1F2A3E; border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: #334155; }
