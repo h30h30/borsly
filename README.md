@@ -2,9 +2,9 @@
 
 # Borsly — 24/7 Solana Stocks, Dollar Savings & Real Stock Guard
 
-**Live App:** [https://borsly.vercel.app/](https://borsly.vercel.app/)  
-**Demo Video (2m 05s):** [Watch on Google Drive](https://drive.google.com/file/d/13VTspXh66ZoABg2QwbSDkY3etYKg4Urr/view)
-**Hackathon Track:** CoinGecko × Superteam Long Tail Hackathon — **Consumer Track**  
+**Live App:** [https://borsly.vercel.app/](https://borsly.vercel.app/)<br>
+**Demo Video (2m 05s):** [Watch on Google Drive](https://drive.google.com/file/d/13VTspXh66ZoABg2QwbSDkY3etYKg4Urr/view)<br>
+**Hackathon Track:** CoinGecko × Superteam Long Tail Hackathon — **Consumer Track**<br>
 **Build Timeline:** Built from scratch starting **December 1, 2026** specifically for this hackathon.
 
 **Borsly** is a beginner-friendly Solana consumer web app that helps everyday users worldwide check real onchain liquidity and estimated price impact *before* buying tokenized stocks (`NVDAx`, `TSLAx`, `AAPLx`, `SPYx`, `QQQx`, etc.) or US Treasury dollar savings (`USDY`), lock crypto profits from their Solana wallet into equities, and verify official RWA mint contracts against fake tickers and Stonk memecoins.
@@ -97,7 +97,7 @@ All CoinGecko calls run **strictly server-side** inside `/api/*` serverless rout
    ```
    Edit `.env.local`:
    ```env
-   COINGECKO_API_KEY=CG-your-analyst-key-here
+   COINGECKO_API_KEY=your-analyst-key-here
    COINGECKO_API_TIER=pro
    ```
 3. Run the app (Vite serves both the React frontend and `/api/*` routes on `http://localhost:5173`):
